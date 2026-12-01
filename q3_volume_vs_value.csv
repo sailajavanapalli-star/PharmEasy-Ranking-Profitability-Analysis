@@ -1,0 +1,28 @@
+region,month,sales_inr,orders,aov_inr,orders_change_pct,aov_change_pct,main_driver
+Bengaluru,2026-04,203505.48,113,1800.93,,,first month
+Bengaluru,2026-05,172929.68,118,1465.51,4.42,-18.63,value-driven
+Bengaluru,2026-06,170294.11,101,1686.08,-14.41,15.05,value-driven
+Guntur,2026-04,62442.27,51,1224.36,,,first month
+Guntur,2026-05,138738.93,77,1801.8,50.98,47.16,volume-driven
+Guntur,2026-06,99745.18,62,1608.79,-19.48,-10.71,volume-driven
+Hyderabad,2026-04,209670.15,158,1327.03,,,first month
+Hyderabad,2026-05,243825.28,145,1681.55,-8.23,26.72,value-driven
+Hyderabad,2026-06,294088.56,216,1361.52,48.97,-19.03,volume-driven
+Karimnagar,2026-04,49815.71,29,1717.78,,,first month
+Karimnagar,2026-05,61585.9,38,1620.68,31.03,-5.65,volume-driven
+Karimnagar,2026-06,34490.58,22,1567.75,-42.11,-3.27,volume-driven
+Nellore,2026-04,85623.19,54,1585.61,,,first month
+Nellore,2026-05,91184.86,64,1424.76,18.52,-10.14,volume-driven
+Nellore,2026-06,94393.62,46,2052.04,-28.13,44.03,value-driven
+Tirupati,2026-04,54582.74,43,1269.37,,,first month
+Tirupati,2026-05,91083.2,58,1570.4,34.88,23.72,volume-driven
+Tirupati,2026-06,75530.99,50,1510.62,-13.79,-3.81,volume-driven
+Vijayawada,2026-04,171334.19,97,1766.33,,,first month
+Vijayawada,2026-05,174863.57,92,1900.69,-5.15,7.61,value-driven
+Vijayawada,2026-06,153849.68,95,1619.47,3.26,-14.8,value-driven
+Visakhapatnam,2026-04,134765.29,91,1480.94,,,first month
+Visakhapatnam,2026-05,50590.08,33,1533.03,-63.74,3.52,volume-driven
+Visakhapatnam,2026-06,100735.57,52,1937.22,57.58,26.37,volume-driven
+Warangal,2026-04,100468.14,64,1569.81,,,first month
+Warangal,2026-05,78339.23,75,1044.52,17.19,-33.46,value-driven
+Warangal,2026-06,66715.24,56,1191.34,-25.33,14.06,volume-driven

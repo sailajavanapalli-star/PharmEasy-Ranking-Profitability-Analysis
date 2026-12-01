@@ -1,0 +1,55 @@
+region,category,sales_inr,share_of_region_pct,category_rank,top2_flag
+Bengaluru,Medical Devices,203563.46,37.23,1,Top 2
+Bengaluru,Wellness & Nutrition,139918.84,25.59,2,Top 2
+Bengaluru,Prescription Medicines,80476.63,14.72,3,
+Bengaluru,Personal Care,44477.11,8.14,4,
+Bengaluru,OTC Medicines,39165.92,7.16,5,
+Bengaluru,Lab Tests,39127.31,7.16,6,
+Guntur,Wellness & Nutrition,96681.71,32.13,1,Top 2
+Guntur,Medical Devices,72469.09,24.08,2,Top 2
+Guntur,Lab Tests,57296.55,19.04,3,
+Guntur,Prescription Medicines,32790.25,10.9,4,
+Guntur,Personal Care,22198.15,7.38,5,
+Guntur,OTC Medicines,19490.63,6.48,6,
+Hyderabad,Medical Devices,216054.81,28.9,1,Top 2
+Hyderabad,Wellness & Nutrition,183973.45,24.61,2,Top 2
+Hyderabad,Prescription Medicines,138203.09,18.49,3,
+Hyderabad,Lab Tests,88898.71,11.89,4,
+Hyderabad,Personal Care,62823.26,8.4,5,
+Hyderabad,OTC Medicines,57630.67,7.71,6,
+Karimnagar,Medical Devices,63260.16,43.36,1,Top 2
+Karimnagar,Wellness & Nutrition,31273.17,21.44,2,Top 2
+Karimnagar,Prescription Medicines,25870.76,17.73,3,
+Karimnagar,OTC Medicines,12125.91,8.31,4,
+Karimnagar,Personal Care,7512.29,5.15,5,
+Karimnagar,Lab Tests,5849.9,4.01,6,
+Nellore,Wellness & Nutrition,73235.03,27.0,1,Top 2
+Nellore,Medical Devices,72008.97,26.55,2,Top 2
+Nellore,Lab Tests,51230.76,18.89,3,
+Nellore,Prescription Medicines,45211.26,16.67,4,
+Nellore,OTC Medicines,15635.86,5.77,5,
+Nellore,Personal Care,13879.79,5.12,6,
+Tirupati,Medical Devices,81622.88,36.9,1,Top 2
+Tirupati,Wellness & Nutrition,42750.32,19.33,2,Top 2
+Tirupati,Prescription Medicines,35704.52,16.14,3,
+Tirupati,Lab Tests,26921.1,12.17,4,
+Tirupati,Personal Care,19905.27,9.0,5,
+Tirupati,OTC Medicines,14292.84,6.46,6,
+Vijayawada,Medical Devices,174620.12,34.92,1,Top 2
+Vijayawada,Wellness & Nutrition,95744.96,19.15,2,Top 2
+Vijayawada,Prescription Medicines,78204.28,15.64,3,
+Vijayawada,Lab Tests,75070.52,15.01,4,
+Vijayawada,Personal Care,50814.0,10.16,5,
+Vijayawada,OTC Medicines,25593.56,5.12,6,
+Visakhapatnam,Medical Devices,92211.07,32.23,1,Top 2
+Visakhapatnam,Wellness & Nutrition,92145.99,32.21,2,Top 2
+Visakhapatnam,Prescription Medicines,46771.12,16.35,3,
+Visakhapatnam,Personal Care,19037.16,6.65,4,
+Visakhapatnam,OTC Medicines,18505.71,6.47,5,
+Visakhapatnam,Lab Tests,17419.89,6.09,6,
+Warangal,Medical Devices,60916.68,24.81,1,Top 2
+Warangal,Wellness & Nutrition,58530.19,23.84,2,Top 2
+Warangal,Prescription Medicines,42204.27,17.19,3,
+Warangal,Personal Care,37089.04,15.11,4,
+Warangal,Lab Tests,25871.89,10.54,5,
+Warangal,OTC Medicines,20910.54,8.52,6,
